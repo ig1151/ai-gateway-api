@@ -230,7 +230,7 @@ class ImageGenerateRequest(BaseModel):
     model: Optional[str] = None
     size: str = "1024x1024"
     n: int = Field(default=1, ge=1, le=4)
-    quality: str = "auto"
+    quality: str = "standard"
     background: Optional[str] = None
     cache: bool = False
 
